@@ -1,5 +1,5 @@
 {% set name = "publicsuffixlist" %}
-{% set version = "1.1.2.20261208" %}
+{% set version = "1.1.2.20261209" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/publicsuffixlist-{{ version }}.tar.gz
-  sha256: d0a3b58fd304c32ab05d2741ffa2b282f278c646fe04ca77ab72435db499a3a8
+  sha256: 77139508ebf8f30289850ef1113f454b6ea37c770c2dd39eaab0b0a978394fe9
 
 build:
   entry_points:
